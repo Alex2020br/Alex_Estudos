@@ -1,17 +1,14 @@
-# Welcome to MkDocs
+# Alexandre Lopes
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Esta é a páginas de meus estudos em Tecnologia.
 
-## Commands
+## Estou aprendendo:
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+- Git;
+- GitHub;
 
-## Project layout
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+## O que ainda vou aprender:
+
+-   Python
+
