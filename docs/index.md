@@ -6,6 +6,10 @@ Esta é a páginas de meus estudos em Tecnologia.
 
 - Git;
 - GitHub;
+- Poetry
+- MkDocs
+- Markdown
+- Material for MkDocs
 
 
 ## O que ainda vou aprender:
