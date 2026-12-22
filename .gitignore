@@ -1,0 +1,33 @@
+# --- PYTHON ---
+# Cache de bytecode gerado automaticamente ao rodar scripts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais (cada máquina cria o seu)
+venv/
+.venv/
+env/
+
+# Arquivos de distribuição e empacotamento
+build/
+dist/
+*.egg-info/
+
+# --- SEGURANÇA E CONFIGURAÇÕES ---
+# Variáveis de ambiente com senhas ou chaves de API
+.env
+
+# --- EDITORES DE TEXTO NO LINUX ---
+# Arquivos de troca e backup do Vim
+*.swp
+*.swo
+*~
+
+# Pastas de configuração local do VS Code
+.vscode/
+
+# --- SISTEMA OPERACIONAL (LINUX) ---
+# Miniaturas e arquivos temporários do gerenciador de arquivos
+.Trash-*
+.directory
