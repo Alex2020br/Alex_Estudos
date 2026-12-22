@@ -4,6 +4,9 @@ __pycache__/
 *.py[cod]
 *$py.class
 
+# mkdocs documentation
+/site
+
 # Ambientes virtuais (cada máquina cria o seu)
 venv/
 .venv/
