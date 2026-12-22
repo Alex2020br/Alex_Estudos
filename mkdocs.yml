@@ -1,2 +1,7 @@
-site_name: My Docs
-
+site_name: Alexandre
+theme:
+  name: material
+  palette:
+    scheme: slate
+plugins:
+  - blog
