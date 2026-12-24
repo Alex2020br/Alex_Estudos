@@ -4,5 +4,18 @@ theme:
   name: material
   palette:
     scheme: slate
+
+  features:
+  - navigation.tabs   # Transforma os itens principais do 'nav' em abas no topo
+  - navigation.tabs.sticky  # (Opcional) Mantém as abas fixas ao rolar a pagina
+  - navigation.indexes      # Permite clicar na aba ou seção para abrir o index.md
+
 plugins:
   - blog
+
+nav:
+  - Início: index.md
+  - Blog:
+    - blog/index.md
+  - Git:
+    - Git/index.md
