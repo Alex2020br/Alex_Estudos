@@ -2,26 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://Alex2020br.github.io/Alex_Estudos/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://Alex2020br.github.io/Alex_Estudos/Git/</loc>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://Alex2020br.github.io/Alex_Estudos/blog/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://Alex2020br.github.io/Alex_Estudos/blog/2026/12/23/t%C3%ADtulo-do-seu-post/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://Alex2020br.github.io/Alex_Estudos/blog/archive/2026/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://Alex2020br.github.io/Alex_Estudos/blog/category/tecnologia/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://Alex2020br.github.io/Alex_Estudos/blog/category/tutoriais/</loc>
-         <lastmod>2026-12-23</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
 </urlset>
